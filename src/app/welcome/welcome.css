@@ -1,0 +1,17 @@
+p {
+  font-family: 'Helvetica', 'Tahoma', 'Courier New', Courier, monospace;
+  font-size: 20px;
+  color: pink;
+}
+
+.container {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: black;
+  margin: 20px;
+  padding: 20px;
+  border-radius: 5px;
+  box-shadow: 10px 5px 5px pink;
+}
