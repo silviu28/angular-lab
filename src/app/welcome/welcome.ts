@@ -3,13 +3,13 @@ import { FormsModule } from '@angular/forms';
 
 @Component({
   selector: 'app-welcome',
-  imports: [],
+  imports: [FormsModule],
   templateUrl: './welcome.html',
   styleUrl: './welcome.css',
 })
 export class Welcome {
   userName = 'Alice';
-  setName(input: string) {
-    this.userName = input;
+  setName() {
+    this.userName;
   }
 }

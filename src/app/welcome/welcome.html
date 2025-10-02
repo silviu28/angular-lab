@@ -3,5 +3,4 @@
   <p>Welcome, {{ userName }} </p>
 </div>
 <h1>Your name</h1>
-<input type="text" placeholder="Alice" #nameInput />
-<button (click)="setName(nameInput.value)">Set</button>
+<input type="text" [(ngModel)]="userName"/>
